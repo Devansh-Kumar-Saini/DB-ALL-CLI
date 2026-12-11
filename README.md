@@ -1,10 +1,10 @@
-<p align="center">
+<!-- <p align="center">
   <a href="https://dball.edgeone.dev/">
     <img src="https://dball.staticdomains.app/icon.svg" width="100" height="100" alt="db-all logo" />
   </a>
-</p>
+</p> -->
 
-<h1 align="center">🚀 db-all</h1>
+<h1 align="center">db-all CLI</h1>
 
 <p align="center">
   <strong>Minimal, zero-dependency streaming database backup, restore, and live cross-engine migration CLI utility in TypeScript.</strong>
