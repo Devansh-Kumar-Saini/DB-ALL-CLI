@@ -1,8 +1,8 @@
-<!-- <p align="center">
+<p align="center">
   <a href="https://dball.edgeone.dev/">
-    <img src="https://dball.staticdomains.app/icon.svg" width="100" height="100" alt="db-all logo" />
+    <img src="https://ik.imagekit.io/hqdf6t67c/Project%20Images/db-all-logo.svg" width="100" height="100" alt="db-all logo" />
   </a>
-</p> -->
+</p>
 
 <h1 align="center">db-all CLI</h1>
 
